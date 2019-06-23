@@ -2,3 +2,5 @@
 https://sonarcloud.io/dashboard?id=DrStefanFriedrich_f2blib
 # Continuous Integration
 https://travis-ci.org/DrStefanFriedrich/f2blib/
+# Sonatype Jira Issue needed for Upload to Maven Central
+https://issues.sonatype.org/browse/OSSRH-49615
